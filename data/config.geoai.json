@@ -264,10 +264,17 @@
         "enabled": true,
         "category": "funding",
         "profile": "geo-science-edu"
+      },
+      {
+        "name": "Google News: GeoAI and foundation models",
+        "url": "https://news.google.com/rss/search?q=GeoAI+OR+%22geospatial+AI%22+OR+%22foundation+model%22+remote+sensing+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+        "enabled": true,
+        "category": "geoai-news",
+        "profile": "geoai"
       }
     ],
     "google_news": {
-      "enabled": true,
+      "enabled": false,
       "query": "GeoAI OR \"geospatial AI\" OR \"foundation model\" remote sensing",
       "language": "en",
       "country": "US",
@@ -297,45 +304,45 @@
     }
   },
   "digest": {
-    "max_items": 20,
+    "max_items": 30,
     "profile_order": [
       "geoai",
       "geo-science-edu"
     ],
     "category_groups": {
       "geoai_research": {
-        "limit": 5,
+        "limit": 6,
         "categories": [
           "geoai-research"
         ]
       },
       "geoai_news": {
-        "limit": 5,
+        "limit": 6,
         "categories": [
           "geoai-news"
         ]
       },
       "climate_research": {
-        "limit": 4,
+        "limit": 5,
         "categories": [
           "climate-research"
         ]
       },
       "climate_news": {
-        "limit": 7,
+        "limit": 8,
         "categories": [
           "climate-news",
           "geoscience-news"
         ]
       },
       "teaching": {
-        "limit": 3,
+        "limit": 4,
         "categories": [
           "education"
         ]
       },
       "funding": {
-        "limit": 3,
+        "limit": 4,
         "categories": [
           "funding"
         ]
