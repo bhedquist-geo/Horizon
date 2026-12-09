@@ -72,6 +72,69 @@
         "owner": "qgis",
         "repo": "QGIS",
         "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "microsoft",
+        "repo": "torchgeo",
+        "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "IBM",
+        "repo": "terratorch",
+        "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "opengeos",
+        "repo": "segment-geospatial",
+        "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "google",
+        "repo": "earthengine-api",
+        "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "corteva",
+        "repo": "rioxarray",
+        "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "zarr-developers",
+        "repo": "zarr-python",
+        "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "OSGeo",
+        "repo": "gdal",
+        "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "developmentseed",
+        "repo": "lonboard",
+        "profile": "geoai"
+      },
+      {
+        "type": "repo_releases",
+        "enabled": true,
+        "owner": "developmentseed",
+        "repo": "titiler",
+        "profile": "geoai"
       }
     ],
     "reddit": {
@@ -121,6 +184,13 @@
       {
         "name": "arXiv cs.CV",
         "url": "https://rss.arxiv.org/rss/cs.CV",
+        "enabled": true,
+        "category": "geoai-research",
+        "profile": "geoai"
+      },
+      {
+        "name": "arXiv eess.IV",
+        "url": "https://rss.arxiv.org/rss/eess.IV",
         "enabled": true,
         "category": "geoai-research",
         "profile": "geoai"
@@ -180,6 +250,20 @@
         "enabled": true,
         "category": "education",
         "profile": "geo-science-edu"
+      },
+      {
+        "name": "Google News: geospatial industry and EO",
+        "url": "https://news.google.com/rss/search?q=Esri+OR+%22Earth+Engine%22+OR+%22Planetary+Computer%22+OR+%22NASA+Earth%22+OR+Maxar+OR+%22Planet+Labs%22+OR+%22geospatial+foundation+model%22+OR+%22Prithvi%22+OR+%22AlphaEarth%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+        "enabled": true,
+        "category": "geoai-news",
+        "profile": "geoai"
+      },
+      {
+        "name": "Google News: funding calls (broad)",
+        "url": "https://news.google.com/rss/search?q=%28NSF+OR+NASA+OR+NOAA+OR+USDA+OR+%22Department+of+Education%22+OR+%22Hispanic-Serving%22+OR+%22Texas+A%26M%22%29+%28%22request+for+proposals%22+OR+%22funding+opportunity%22+OR+%22call+for+proposals%22+OR+%22grant+program%22%29+%28geoscience+OR+geospatial+OR+%22remote+sensing%22+OR+climate+OR+%22data+science%22+OR+STEM+OR+%22higher+education%22%29+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+        "enabled": true,
+        "category": "funding",
+        "profile": "geo-science-edu"
       }
     ],
     "google_news": {
@@ -220,13 +304,13 @@
     ],
     "category_groups": {
       "geoai_research": {
-        "limit": 8,
+        "limit": 5,
         "categories": [
           "geoai-research"
         ]
       },
       "geoai_news": {
-        "limit": 3,
+        "limit": 5,
         "categories": [
           "geoai-news"
         ]

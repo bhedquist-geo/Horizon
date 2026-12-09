@@ -16,6 +16,8 @@ Apply this first. An item must have geospatial, Earth-observation, remote sensin
 
 # Evaluation guidance
 
+A new benchmark or dataset paper alone scores 7-8. Score it 9-10 only when the data and code are openly available and an instructor or practitioner could use them in a course or training project right away. Applied tutorials, tool releases, and workflow guides of equal practical value should score as high as benchmark papers.
+
 Reward reproducibility (open code, open data, documented methods), evaluation on real geospatial data with sensible baselines, honest discussion of limitations, and material that can be turned into a course exercise or training project. Distinguish measured results from vendor claims. Do not reward hype, brand reputation, or novelty without evidence. Treat routine bug-fix releases as low value, but treat releases that add major features or change common workflows as valuable.
 
 Use three to five specific topic tags, and use only tags that describe the item's actual subject matter.
