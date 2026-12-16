@@ -5,320 +5,336 @@ date: 2026-12-16
 lang: en
 ---
 
-> From 774 items, 19 important content pieces were selected
+> From 485 items, 20 important content pieces were selected
 
 ---
 
 **GeoAI and Geospatial Data Science**
-1. [DIRA: An Agentic Feedback Loop for Earth Mapping](#item-geoai-1) ⭐️ 10.0/10
-2. [OmniRSeg: Multimodal Referring Expression Segmentation for Earth Observation](#item-geoai-2) ⭐️ 9.0/10
-3. [Interpretable Spectral Learning for Active Fire Segmentation](#item-geoai-3) ⭐️ 9.0/10
-4. [RingMo-World: A Spatiotemporal World Modeling Framework for Remote Sensing](#item-geoai-4) ⭐️ 9.0/10
-5. [OrthoCities Benchmark and OrthoDiT for Metric Roof Reconstruction](#item-geoai-5) ⭐️ 9.0/10
-6. [Finding Heritable Latent Phenotypes in Crop Field Trial Image Embeddings](#item-geoai-6) ⭐️ 9.0/10
+1. [HazardX: Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting](#item-geoai-1) ⭐️ 9.0/10
+2. [Benthic-VLBench and BenthicSage Models for Automated Marine Imagery Analysis](#item-geoai-2) ⭐️ 9.0/10
+3. [HelioBench: A Multispectral Vision-Language Benchmark for Photovoltaic Assessment](#item-geoai-3) ⭐️ 9.0/10
+4. [MOSS: Generative Super-Resolved Semantic Segmentation for Satellite Image Time Series](#item-geoai-4) ⭐️ 9.0/10
+5. [TerraZoom-RAE: Arbitrary-Scale Super-Resolution for Sentinel-2 Imagery](#item-geoai-5) ⭐️ 8.0/10
+6. [Transition Reconstruction Framework for Quantizing Diffusion Models](#item-geoai-6) ⭐️ 8.0/10
 
 **Climate, Geoscience, Teaching and Funding**
-1. [Climate in a Bottle: A Kilometer-Scale Generative Atmospheric Model](#item-geo-science-edu-1) ⭐️ 9.0/10
-2. [HydroGCN: Graph Neural Network Surrogate for Floodplain Water-Depth Prediction](#item-geo-science-edu-2) ⭐️ 8.0/10
-3. [Large-Scale CFD and POD/PCA Analysis of Urban Airflow in Madrid](#item-geo-science-edu-3) ⭐️ 8.0/10
-4. [Latent-Space Diffusion for Oceanographic Data Assimilation](#item-geo-science-edu-4) ⭐️ 8.0/10
-5. [Satellite-Based 3D Reconstruction and Forecasting of Oceanic Mesoscale Eddies](#item-geo-science-edu-5) ⭐️ 8.0/10
-6. [New Model Shows Agrivoltaic Systems Cool Crops and Farm Workers](#item-geo-science-edu-6) ⭐️ 8.0/10
-7. [Grand Canyon Rocks Reveal Ancient 19-Hour Days](#item-geo-science-edu-7) ⭐️ 8.0/10
-8. [Delayed Secondary Landslide Follows Bhutan GLOF](#item-geo-science-edu-8) ⭐️ 8.0/10
-9. [Karnataka Reports 36,000 Dried Lakes Amid Deepening Drought](#item-geo-science-edu-9) ⭐️ 7.0/10
-10. [Panama Canal Sells Out Long-Term Slots Through Early April Due to Drought](#item-geo-science-edu-10) ⭐️ 7.0/10
-11. [China&\#x27;s Entry into CORSIA and Global Aviation Emissions](#item-geo-science-edu-11) ⭐️ 7.0/10
-12. [Western Voters Favor Compromise on Colorado River Drought](#item-geo-science-edu-12) ⭐️ 6.0/10
-13. [Surprise Considers Drought Plan to Halt New Development](#item-geo-science-edu-13) ⭐️ 6.0/10
+1. [Deep Learning Emulator for Rapid Community-Scale Coastal Flooding Predictions](#item-geo-science-edu-1) ⭐️ 8.0/10
+2. [Data Composition Shifts Drive Apparent Trends in U.S. Pilot-Report Turbulence Archive](#item-geo-science-edu-2) ⭐️ 8.0/10
+3. [AnaMorph: Efficient Probabilistic Downscaling for Regional Climate Forecasts](#item-geo-science-edu-3) ⭐️ 8.0/10
+4. [Efficient Training Strategy for Coastal Storm Surge Surrogate Models](#item-geo-science-edu-4) ⭐️ 8.0/10
+5. [COSIMA Cookbook for Ocean and Sea-Ice Modelling](#item-geo-science-edu-5) ⭐️ 8.0/10
+6. [El Niño Drives Sharp Increases in Dengue Cases Across the Americas](#item-geo-science-edu-6) ⭐️ 8.0/10
+7. [Pairing Geoscientists with Community Partners in Newark](#item-geo-science-edu-7) ⭐️ 8.0/10
+8. [Tracking the Progressive Landslide Evolution After Bhutan&\#x27;s Sintaphu Lake GLOF](#item-geo-science-edu-8) ⭐️ 8.0/10
+9. [Atmospheric Explosions Reveal Gradual Venusian Volcanic Resurfacing](#item-geo-science-edu-9) ⭐️ 7.0/10
+10. [Fiji Faces El Niño Water Crisis Amid Commercial Exports](#item-geo-science-edu-10) ⭐️ 7.0/10
+11. [Prolonged Drought Triggers Water and Food Shortages in Tonga](#item-geo-science-edu-11) ⭐️ 7.0/10
+12. [Panama Canal Sells Out Long-Term Slots Through Early April Amid Drought](#item-geo-science-edu-12) ⭐️ 7.0/10
+13. [Surprise, Arizona Considers Drought Plan to Halt New Development](#item-geo-science-edu-13) ⭐️ 6.0/10
+14. [Melaka Designated as Malaysia&\#x27;s 12th National Geopark](#item-geo-science-edu-14) ⭐️ 5.0/10
 
 ---
 
 ## GeoAI and Geospatial Data Science
 
 <a id="item-geoai-1"></a>
-### [DIRA: An Agentic Feedback Loop for Earth Mapping](https://arxiv.org/abs/2612.19155) ⭐️ 10.0/10
+### [HazardX: Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting](https://arxiv.org/abs/2612.23292) ⭐️ 9.0/10
 
-The authors present Distributed Imagery Reasoning Agents \(DIRA\), an open-source framework that coordinates parallel vision-language model agents in an active-learning feedback loop to annotate Earth observation imagery without human-in-the-loop labels. On standalone benchmarks, top labelers achieve 0.85 mean accuracy on crops, 0.766 IoU on floodwater, and 0.817 F1 on buildings. Evaluated across multiple scales, city-scale U-Nets trained on agent-generated building outlines in New Zealand reach 0.794 IoU, while a national-scale Random Forest mapping maize across Kenya achieves a log-scale Pearson correlation of r = 0.89 with official county statistics.
+The authors introduce HazardX, a unified framework, benchmark, and open-source repository designed to advance multimodal foundation models for natural hazard monitoring and forecasting using Earth observation data. HazardX-Bench evaluates 20 monitoring methods across six datasets and 11 forecasting methods across four datasets spanning floods, landslides, and wildfires. Results indicate that no single architecture or model scale is consistently optimal; performance depends on hazard characteristics, sensing configuration, temporal context, pretraining domain, and downstream adaptation.
 
-rss · arXiv cs.CV · Dec 15, 05:00
+rss · arXiv cs.CV · Dec 16, 05:00
 
-**「Context」** Scarce and expensive reference labels limit data-driven Earth observation mapping for agriculture and disaster response. Dira addresses this by combining vision-language models—advanced artificial intelligence models that reason jointly over images and text—with active-learning loops to automate training data generation.
+**「Context」** Natural hazard monitoring and forecasting have historically developed as separate research streams, limiting systematic comparison and the integration of multimodal foundation models. HazardX bridges this gap by organizing heterogeneous spatial, spectral, temporal, and cross-sensor Earth observation information into a common multimodal representation and spatiotemporal formulation.
 
-**「Application」** Geospatial instructors and researchers can use the open-source repository to teach advanced GeoAI workflows or adopt the active-learning framework for automated large-scale environmental mapping.
+**「Application」** Geospatial instructors and researchers can utilize the open-source HazardX repository, datasets, and benchmark suite as a comprehensive educational resource and baseline for teaching advanced GeoAI, spatiotemporal forecasting, and disaster risk reduction methods.
 
-**Tags**: `#GeoAI`, `#Earth observation`, `#vision-language models`, `#active learning`, `#open source`
+**Tags**: `#GeoAI`, `#Earth observation`, `#natural hazards`, `#foundation models`, `#spatiotemporal forecasting`
 
 ---
 
 <a id="item-geoai-2"></a>
-### [OmniRSeg: Multimodal Referring Expression Segmentation for Earth Observation](https://arxiv.org/abs/2612.19142) ⭐️ 9.0/10
+### [Benthic-VLBench and BenthicSage Models for Automated Marine Imagery Analysis](https://arxiv.org/abs/2612.23650) ⭐️ 9.0/10
 
-The authors introduce OmniRSeg, a multimodal referring expression segmentation model and the 69,853-sample OmniRSeg-70K dataset spanning 26 categories for Earth observation. The model maps text, speech, and visual prompts into a common condition-token interface to jointly guide target-image feature extraction and mask prediction. Evaluating all seven prompt combinations, the authors report that OmniRSeg achieves superior segmentation performance over evaluated modality-specific methods and outperforms the strongest evaluated multimodal fusion baseline by 18.96 percentage points while reducing computational overhead.
+The paper introduces Benthic-VLBench, a benchmark spanning six tasks and 38,146 scene-isolated images aligned with the Collaborative and Automated Tools for Analysis of Marine Imagery \(CATAMI\) taxonomy. By fine-tuning open-weight vision-language models on this benchmark and the new ReefVitals dataset, the authors developed the BenthicSage models. The source reports that BenthicSage outperforms proprietary models by 14 to 51 percentage points on benthic cover, habitat, and coral health tasks while tracking survey cover across unseen sites, though rare growth forms remain challenging.
 
-rss · arXiv cs.CV · Dec 15, 05:00
+rss · arXiv cs.CV · Dec 16, 05:00
 
-**「Context」** Referring expression segmentation aims to segment image targets based on user prompts, serving as a unified interface for diverse remote sensing tasks. Prior work primarily relied on text-based target specification, leaving a gap in natural user interaction across heterogeneous cues like speech and visual examples. Referring expression segmentation is the computer vision task of generating pixel masks for image regions described by specific user queries.
+**「Context」** Automated benthic image analysis is hindered because general vision-language models lack grounding in standardized marine taxonomies like CATAMI. This work builds upon public marine sources and expert annotations to bridge the gap between rapid image collection and expert annotation bottlenecks.
 
-**「Application」** Geospatial researchers and instructors can use the publicly available OmniRSeg code and OmniRSeg-70K dataset as a hands-on tool for teaching multimodal GeoAI concepts and exploring flexible, prompt-driven remote sensing image analysis.
+**「Application」** Geospatial researchers and instructors can utilize the open-source BenthicSage models, code, and BenthicVLBench datasets as practical tools for automated marine monitoring workflows or as instructional material for teaching vision-language model adaptation in environmental remote sensing.
 
-**Tags**: `#GeoAI`, `#Remote Sensing`, `#Segmentation`, `#Multimodal Learning`, `#Datasets`
+**Tags**: `#vision-language models`, `#marine imagery`, `#benthic monitoring`, `#benchmarks`, `#geospatial data science`
 
 ---
 
 <a id="item-geoai-3"></a>
-### [Interpretable Spectral Learning for Active Fire Segmentation](https://arxiv.org/abs/2612.19165) ⭐️ 9.0/10
+### [HelioBench: A Multispectral Vision-Language Benchmark for Photovoltaic Assessment](https://arxiv.org/abs/2612.24001) ⭐️ 9.0/10
 
-The source reports a hybrid dual-branch architecture for active fire segmentation using joint Landsat-8 and Sentinel-2 data. The method combines hierarchical deep semantic feature extraction with an explicit, lightweight learnable spectral decision module requiring only 13 parameters per sensor. Evaluated on wildfire datasets, the approach achieves 89.0% precision, 85.1% recall, and an 86.8% F1-score, outperforming standalone deep models, traditional thresholds, and a recent foundation model.
+The authors introduce HelioBench, a multispectral remote sensing vision-language benchmark designed for photovoltaic infrastructure assessment and energy reasoning. The benchmark comprises 6,374 global Sentinel-2 images spanning 2018 to 2026, paired with 26,397 Instruct QA pairs and 7,138 Bench QA pairs distributed across 23 tasks. Evaluations of 13 general-purpose and remote-sensing vision-language models revealed widespread limitations in quantitative assessment and spectral grounding, while instruction fine-tuning raised the Qwen3.5-9B model&\#x27;s average accuracy from 23.0% to 50.7%.
 
-rss · arXiv cs.CV · Dec 15, 05:00
+rss · arXiv cs.CV · Dec 16, 05:00
 
-**「Context」** This work addresses the trade-off between the lack of interpretability in deep learning models and the rigidity of traditional threshold-based methods in multi-sensor active fire detection. The authors release their code, datasets, and trained models publicly to support further research.
+**「Context」** This work addresses the underexplored capability of vision-language models to process 12-band multispectral Earth observation data for energy-oriented assessments rather than standard RGB inputs. It builds on remote sensing analytics by introducing structured multi-task evaluation for renewable energy infrastructure across diverse global deployments.
 
-**「Application」** Geospatial instructors and researchers can use the publicly available code, datasets, and models as a practical tool for active fire mapping or as a reference architecture for teaching interpretable GeoAI and multi-sensor Earth observation methods.
+**「Application」** Geospatial instructors and researchers can use HelioBench as an open dataset and benchmark to evaluate vision-language models, adapt multispectral fine-tuning methods, or teach advanced GeoAI concepts related to the energy transition.
 
-**Tags**: `#GeoAI`, `#active fire detection`, `#remote sensing`, `#Landsat-8`, `#Sentinel-2`
+**Tags**: `#GeoAI`, `#Remote Sensing`, `#Vision-Language Models`, `#Multispectral Imagery`, `#Earth Observation`
 
 ---
 
 <a id="item-geoai-4"></a>
-### [RingMo-World: A Spatiotemporal World Modeling Framework for Remote Sensing](https://arxiv.org/abs/2612.20098) ⭐️ 9.0/10
+### [MOSS: Generative Super-Resolved Semantic Segmentation for Satellite Image Time Series](https://arxiv.org/abs/2612.24898) ⭐️ 9.0/10
 
-The authors introduce RingMo-World, a remote sensing world modeling framework that bridges representation learning and generative modeling by coupling a world representation model with a world generation model. Trained on an extensive multi-platform corpus of 8.8 million spatiotemporal frames, the framework is evaluated across eight representative tasks, achieving a 35.6% Frechet Video Distance reduction over baseline methods on video prediction.
+The source reports the release of MOSS, a family of generative super-resolved semantic segmentation models designed to map fine-scale structures from satellite image time series. It includes two model variants: MOSS-LITE, a lightweight baseline, and MOSS-FLOW, a conditional discrete flow matching model that generates sharp semantic maps. The authors introduce a comprehensive benchmark covering six datasets with high-resolution annotations and provide open-source code, datasets, and model checkpoints.
 
-rss · arXiv cs.CV · Dec 15, 05:00
+rss · arXiv cs.CV · Dec 16, 05:00
 
-**「Context」** Existing remote sensing foundation models typically handle only isolated subsets of tasks, while natural scene world models fail to capture the densely co-existing targets and broad spatiotemporal scales unique to Earth observation. RingMo-World addresses these gaps by jointly modeling cross-task spatiotemporal regularities, utilizing a hypergraph correlation module and regime-specific LoRA \(Low-Rank Adaptation\) experts to decouple object motion from background changes.
+**「Context」** Super-resolved semantic segmentation addresses the limitation where satellite image time series offer rich temporal data but insufficient spatial resolution to map features like buildings and roads. This work builds on super-resolved semantic segmentation by using temporal observations to recover spatial details and generative modeling to resolve ambiguous structures.
 
-**「Application」** Geospatial instructors and researchers can leverage the open-source codebase and pre-trained framework to teach advanced GeoAI concepts, explore spatiotemporal video prediction, or adapt the method for customized remote sensing perception and generation tasks.
+**「Application」** Geospatial researchers and instructors can use the released MOSS models, code, and benchmark datasets as practical tools for high-resolution land cover mapping or as case studies for teaching advanced remote sensing and generative modeling techniques.
 
-**Tags**: `#GeoAI`, `#remote sensing`, `#world models`, `#spatiotemporal analysis`, `#representation learning`
+**Tags**: `#super-resolution`, `#semantic segmentation`, `#satellite image time series`, `#generative modeling`, `#remote sensing`
 
 ---
 
 <a id="item-geoai-5"></a>
-### [OrthoCities Benchmark and OrthoDiT for Metric Roof Reconstruction](https://arxiv.org/abs/2612.21146) ⭐️ 9.0/10
+### [TerraZoom-RAE: Arbitrary-Scale Super-Resolution for Sentinel-2 Imagery](https://arxiv.org/abs/2612.23633) ⭐️ 8.0/10
 
-The source reports the release of OrthoCities, a cross-city benchmark featuring centimeter nadir orthophotos and registered metric Level of Detail 2 roof surfaces for 487,332 buildings across 12 cities and 5 countries. To address the vertical scale gap in monocular reconstruction, the authors introduce OrthoDiT, a height-consistent point diffusion model that combines a height-supervised upsampler with a point denoiser. Evaluated against adapted depth regressors, OrthoDiT achieves an F1@25 cm of 0.705, a height error of 0.66 meters, an orientation error of 3.3 degrees, and an order-of-magnitude lower Kernel Inception Distance while preserving sharp roof facets.
+The source reports the release of TerraZoom-RAE, a generative framework that achieves continuous-scale super-resolution of Sentinel-2 imagery up to 29.5x using flow matching in DINOv2 representation space. Evaluated on fMoW-Sentinel, WorldStrat, and GeoSR-Bench, the method outperforms prior approaches across perceptual, semantic, and distributional quality metrics, achieving an FID of 10.7 on 25-29.5x super-resolution compared to 35.4 for the next best method.
 
-rss · arXiv cs.CV · Dec 15, 05:00
+rss · arXiv cs.CV · Dec 16, 05:00
 
-**「Context」** Monocular reconstruction of metric LoD2 \(Level of Detail 2\) roofs—representing buildings with generalized roof shapes—is critical for urban digital twins, but it has historically lacked multi-city benchmarks and struggled with the vertical scale gap between building elevations and roof relief. Level of Detail 2 refers to 3D building models featuring standardized roof structures. Kernel Inception Distance is a metric used to evaluate the distributional quality and realism of generated shapes compared to ground truth.
+**「Context」** Traditional super-resolution methods typically operate at small, fixed upsampling ratios, offering limited scale flexibility and lower perceptual quality. TerraZoom-RAE builds on pre-trained visual priors by conditioning a flow-matching model on physical ground scale to support arbitrary upsampling factors. DINOv2 refers to a self-supervised vision transformer model that provides robust pre-trained visual representations, while FID \(Fréchet Inception Distance\) measures the similarity between generated and real image distributions.
 
-**「Application」** Geospatial instructors and researchers can use the OrthoCities dataset, benchmark, and the open-source OrthoDiT model as a concrete resource to teach advanced GeoAI, evaluate cross-city generalization, or adapt state-of-the-art 3D urban reconstruction pipelines.
+**「Application」** Geospatial instructors and researchers can use TerraZoom-RAE as a cutting-edge method to adapt for continuous-scale remote sensing enhancement or explore open-access GeoAI architectures for handling scarce high-resolution Earth observation data.
 
-**Tags**: `#GeoAI`, `#Remote Sensing`, `#3D Urban Reconstruction`, `#Datasets and Benchmarks`, `#Point Diffusion`
+**Tags**: `#super-resolution`, `#Sentinel-2`, `#GeoAI`, `#remote sensing`, `#generative models`
 
 ---
 
 <a id="item-geoai-6"></a>
-### [Finding Heritable Latent Phenotypes in Crop Field Trial Image Embeddings](https://arxiv.org/abs/2612.21888) ⭐️ 9.0/10
+### [Transition Reconstruction Framework for Quantizing Diffusion Models](https://arxiv.org/abs/2612.23758) ⭐️ 8.0/10
 
-The study introduces a label-free method that leverages multi-environment field trial image embeddings to isolate heritable subspaces without direct trait labels or genetic markers. By evaluating 34 frozen vision encoders across wheat trials, the authors find that cross-season and cross-site correlations rank encoders effectively, while genome-wide association studies recover planted effects and locate regions tied to unmeasured traits like spikelet number.
+The authors introduce Transition Reconstruction for Quantizing Diffusion Models \(TRecQ-DM\), a post-training quantization framework that reconstructs model-native reverse transitions to mitigate error propagation across steps. It features Denoising Transition Reconstruction \(DTR\) and a Transition-Guided Quantization Solver \(TQS\) to jointly optimize channel scales, rounding, and activation grids. Evaluated on six U-Net and DiT backbones for natural-image and remote-sensing super-resolution, INT4 deployment achieved superior PSNR, SSIM, and LPIPS metrics, 2.91–4.55× denoiser speedup, and 6.19–6.48× storage compression.
 
-rss · arXiv cs.CV · Dec 15, 05:00
+rss · arXiv cs.CV · Dec 16, 05:00
 
-**「Context」** While high-throughput phenotyping platforms frequently image crop genotypes, environmental factors like weather and lighting typically dominate embedding variance. This approach builds on remote sensing and computer vision in agriculture by establishing a label-free evaluation framework for foundation models like DINOv2 and DINOv3 in crop monitoring.
+**「Context」** Standard post-training quantization for diffusion models typically targets individual layers or blocks, allowing local errors to accumulate across reverse sampling steps. TRecQ-DM addresses this by aligning full-precision and quantized next states under identical conditions, improving both calibration efficiency and generation quality.
 
-**「Application」** Geospatial instructors and researchers can use this method as a framework to evaluate frozen vision encoders or adapt the cross-site correlation approach for analyzing agricultural remote sensing datasets without relying on extensive ground-truth trait labels.
+**「Application」** Geospatial instructors and researchers can use TRecQ-DM as a method to adapt and deploy large diffusion models for remote-sensing super-resolution under memory-constrained INT4 hardware environments.
 
-**Tags**: `#GeoAI`, `#Remote Sensing`, `#Computer Vision`, `#Agriculture`, `#Foundation Models`
+**Tags**: `#Diffusion Models`, `#Quantization`, `#Super-Resolution`, `#Remote Sensing`, `#Model Compression`
 
 ---
 
 ## Climate, Geoscience, Teaching and Funding
 
 <a id="item-geo-science-edu-1"></a>
-### [Climate in a Bottle: A Kilometer-Scale Generative Atmospheric Model](https://arxiv.org/abs/2505.06474) ⭐️ 9.0/10
+### [Deep Learning Emulator for Rapid Community-Scale Coastal Flooding Predictions](https://arxiv.org/abs/2612.23256) ⭐️ 8.0/10
 
-Researchers introduce Climate in a Bottle \(cBottle\), a diffusion-based generative foundation model that emulates global 5 km climate simulations and reanalysis on a 12.5-million-pixel HEALPix grid. Operating without traditional autoregressive rollouts, cBottle uses a two-stage architecture comprising a coarse-resolution generator conditioned on sea surface temperatures and solar position, followed by a patch-based 16x super-resolution stage. The source reports that the framework successfully reproduces climate statistics across diurnal to seasonal timescales and emulates extreme phenomena like tropical cyclones.
+Researchers developed a deep learning emulator that couples a convolutional autoencoder with a recurrent network to predict community-scale hurricane storm surge and coastal flooding. Using generalized stratified sampling based on peak reference wind speeds, the framework directs hydrodynamic simulations toward high-impact storms to generate efficient training data. Evaluated for Marco Island, Florida, the emulator achieved a 0.9935 correlation with simulated peak water levels on unseen storms and generated an 18-hour high-resolution water-level sequence in an average of 0.17 seconds, compared to seven hours for standard regional simulations.
 
-rss · arXiv physics.ao-ph · Dec 15, 05:00
+rss · arXiv physics.ao-ph · Dec 16, 05:00
 
-**「Context」** Prevailing autoregressive climate emulators often suffer from drifts, instabilities, and component-coupling challenges when scaled to high resolutions or long time horizons. By leveraging diffusion models to directly sample from the full distribution of atmospheric states, this approach avoids accumulated errors from step-by-step forecasting. However, the source notes that evaluating massive high-resolution outputs and ensuring physical consistency across diverse data modalities remain complex challenges.
+**「Context」** Traditional regional hydrodynamic simulations resolve hurricane-driven flooding accurately but are computationally expensive to repeat for large storm ensembles. The authors note that spatial features are retained in a learned latent space via a convolutional autoencoder to enable narrow storm-input projections and fast map reconstructions. Limitations and uncertainties include evaluation restricted to a single residential study area and dependence on the effectiveness of the initial stratified sampling indicator.
 
-**「Relevance」** This paper offers valuable material for advanced coursework in atmospheric science and machine learning, particularly for discussing alternatives to autoregressive climate modeling. Researchers can utilize the framework&\#x27;s zero-shot capabilities—such as bias correction, downscaling, and channel infilling—to bridge multiple data modalities in regional and global climate studies.
+**「Relevance」** This methodology can be incorporated into advanced GIS or hydroclimatology courses to discuss modern approaches in surrogate modeling and machine learning applications for natural hazards. Researchers studying climate impacts and coastal resilience can utilize this emulation framework for large-scale ensemble flood risk analyses.
 
-**Tags**: `#climate modeling`, `#machine learning`, `#remote sensing`, `#atmospheric science`, `#high-resolution data`
+**Tags**: `#coastal flooding`, `#deep learning`, `#storm surge`, `#hydrodynamic modeling`, `#GIS`
 
 ---
 
 <a id="item-geo-science-edu-2"></a>
-### [HydroGCN: Graph Neural Network Surrogate for Floodplain Water-Depth Prediction](https://arxiv.org/abs/2612.19099) ⭐️ 8.0/10
+### [Data Composition Shifts Drive Apparent Trends in U.S. Pilot-Report Turbulence Archive](https://arxiv.org/abs/2612.23257) ⭐️ 8.0/10
 
-The source reports the development of HydroGCN, a graph neural network surrogate designed to accelerate floodplain water-depth simulations using an irregular mesh of the Lower Severn floodplain in the UK. Trained on data from 2019 to 2021 with evaluation in 2023, the model achieved a Nash-Sutcliffe efficiency of 1.000 and a root mean square error of 0.010 meters compared to the SW2D-DDP shallow-water model. Furthermore, HydroGCN simulated the entire 2019–2023 period in approximately three and a half minutes, yielding a 70-fold speed-up over the four-hour runtime of the traditional model.
+An analysis of 1,922,573 turbulence-describing pilot reports from transport jets between 25,000 and 45,000 feet over the contiguous U.S. from 2001 to 2025 reveals that the share of moderate-or-greater reports fell from 64.6% to 37.7%. The study found that shifts in report sources and data composition heavily influence apparent clear-air turbulence trends, with changing source mixes accounting for significant portions of historical variations.
 
-rss · arXiv physics.ao-ph · Dec 15, 05:00
+rss · arXiv physics.ao-ph · Dec 16, 05:00
 
-**「Context」** This work addresses the high computational cost of physics-based hydraulic models, which provide detailed simulations but remain expensive to run. The authors note that while HydroGCN closely matched the numerical benchmark, both models yielded identical Nash-Sutcliffe efficiency and root mean square error values of 0.755 and 0.723 meters respectively when validated against sparse physical observations at Mythe Bridge.
+**「Context」** While reanalyses and climate models suggest clear-air turbulence is increasing at cruise altitudes, this paper examines what trend statements the public U.S. pilot-report archive actually supports. The author notes that trend estimates depend heavily on the chosen time window, denominator, and source mix, meaning that interpreting these archives as pure atmospheric change requires source-aware models and calibration.
 
-**「Relevance」** This methodology can be incorporated into graduate-level coursework on hydroinformatics or spatial machine learning to demonstrate how graph neural networks approximate complex physical simulations. In research, the surrogate model offers a pathway for running rapid ensemble flood forecasts and climate impact assessments that require extensive computational iterations.
+**「Relevance」** This study can be used in atmospheric science research and advanced climatology courses to teach rigorous handling of large observational datasets, data reliability, and the importance of accounting for reporting biases in geospatial archives.
 
-**Tags**: `#Hydrology`, `#Floodplain Modeling`, `#Graph Neural Networks`, `#Water Resources`, `#Remote Sensing &amp; GIS`
+**Tags**: `#climate change`, `#atmospheric science`, `#turbulence`, `#data analysis`, `#aviation weather`
 
 ---
 
 <a id="item-geo-science-edu-3"></a>
-### [Large-Scale CFD and POD/PCA Analysis of Urban Airflow in Madrid](https://arxiv.org/abs/2612.19102) ⭐️ 8.0/10
+### [AnaMorph: Efficient Probabilistic Downscaling for Regional Climate Forecasts](https://arxiv.org/abs/2612.23252) ⭐️ 8.0/10
 
-This study models 24-hour urban airflow and pollutant dispersion in the Vallecas district of Madrid using large-scale Reynolds-Averaged Navier-Stokes simulations coupled with Proper Orthogonal Decomposition and Principal Component Analysis. Based on LiDAR data and measured hourly meteorology for the most polluted day of 2024, the research evaluates carbon monoxide, nitrogen oxides, and particulate matter transport near planned housing units and motorways. The joint analysis reveals that leading coupled modes correspond to weak wind stagnation conditions, which enhance pollutant accumulation and affect over 40% of days annually in Madrid.
+The paper introduces AnaMorph, a fast analog-initialized latent transport model designed to bridge coarse global forecasts with high-resolution regional climate fields. Trained across several European regional analysis datasets, the model utilizes high-resolution terrain and land-cover data—such as elevation and vegetation fractions—to reconstruct native grid fields. Generating a 20-member regional ensemble takes under five minutes on a single GPU.
 
-rss · arXiv physics.ao-ph · Dec 15, 05:00
+rss · arXiv physics.ao-ph · Dec 16, 05:00
 
-**「Context」** The work builds on single-variable urban flow models by integrating velocity and pollutant concentration datasets to statistically link airflow structures directly to pollutant transport at the snapshot level. The authors note this represents the first joint Proper Orthogonal Decomposition of a combined velocity-pollutant dataset in a real large-scale urban configuration, providing a physically interpretable framework for dispersion patterns.
+**「Context」** Operational global forecasts typically preserve large-scale synoptic evolution but fail to resolve critical kilometer-scale regional structures like frontal, orographic, and convective systems. AnaMorph addresses this by retrieving historical regional residuals from similar global states and adapting them in a compressed latent space. The authors report that the complete training chain requires 3840 GPU-hours over roughly 30 accumulated wall-clock hours.
 
-**「Relevance」** This methodology can be incorporated into advanced GIS, urban climatology, and air quality research to analyze how specific wind patterns influence urban pollutant accumulation. Faculty can use the case study to teach coupled numerical modeling approaches and data-driven dimensionality reduction techniques in urban environmental planning.
+**「Relevance」** This efficient downscaling methodology can be incorporated into advanced geographic information systems or climate courses to demonstrate modern machine learning applications in atmospheric science. Researchers focusing on climate adaptation and water resources can adopt this framework to rapidly generate probabilistic regional ensembles across heterogeneous domains.
 
-**Tags**: `#urban climate`, `#air pollution`, `#computational fluid dynamics`, `#GIS and remote sensing`, `#urban geography`
+**Tags**: `#climate modeling`, `#downscaling`, `#remote sensing`, `#atmospheric science`, `#GIS`
 
 ---
 
 <a id="item-geo-science-edu-4"></a>
-### [Latent-Space Diffusion for Oceanographic Data Assimilation](https://arxiv.org/abs/2612.19106) ⭐️ 8.0/10
+### [Efficient Training Strategy for Coastal Storm Surge Surrogate Models](https://arxiv.org/abs/2511.07269) ⭐️ 8.0/10
 
-Researchers propose a Conditional Denoising Diffusion Probabilistic Model \(CDDPM\) for latent-space data assimilation and bias correction in operational oceanography. Tested over the Mediterranean Sea at a 1/24 degree resolution across a two-year period, the model reduces sea surface temperature error by 25 percent compared to free-running NEMO simulations. Additionally, without direct salinity observations, it decreases sea surface salinity error by 16 percent and extreme salinity errors by 40 percent.
+The study introduces a cost-effective training data reduction strategy for machine learning-based coastal storm surge surrogate models to handle evolving climate and landscape scenarios. By reducing the dataset to approximately 5% of its original size—using 5,000 of 80,000 grid points, 10 of 12 input features, and 60 of 90 storms—the resulting model maintains a robust correlation coefficient of 0.94 compared to models trained on full datasets.
 
-rss · arXiv physics.ao-ph · Dec 15, 05:00
+rss · arXiv physics.ao-ph · Dec 16, 05:00
 
-**「Context」** Standard operational oceanography methods like variational and ensemble Kalman techniques are computationally expensive and require adjoint models or large ensembles. The CDDPM addresses this by injecting sparse observations into the latent space of a diffusion process, utilizing land masking and an optional tail network. The authors note that the method relies on training pairs of free-running simulations and reanalyses without requiring retraining.
+**「Context」** Integrating projected future climate and landscape scenarios into coastal hazard assessments requires extensive numerical simulations of synthetic storm suites over large geospatial domains, creating substantial computational burdens. The authors address this by trimming training data across grid points, input features, and storm suite size while introducing methods to support efficient storm set expansion for future scenario analyses.
 
-**「Relevance」** This research can be integrated into advanced earth science or GIS coursework focusing on machine learning applications in oceanography and climate modeling. Researchers studying data assimilation and satellite remote sensing can use these methodological insights to address computational bottlenecks in numerical models.
+**「Relevance」** This methodology provides a practical framework for researchers and educators working with computationally intensive coastal flood simulations and machine learning applications. It can be integrated into advanced GIS or earth science coursework focusing on natural hazards and computational modeling, or utilized in research proposals aiming to reduce the computational costs of climate change impact assessments.
 
-**Tags**: `#data assimilation`, `#oceanography`, `#machine learning`, `#remote sensing`, `#climate modeling`
+**Tags**: `#storm surge`, `#machine learning`, `#climate change`, `#coastal hazards`, `#surrogate modeling`
 
 ---
 
 <a id="item-geo-science-edu-5"></a>
-### [Satellite-Based 3D Reconstruction and Forecasting of Oceanic Mesoscale Eddies](https://arxiv.org/abs/2612.19122) ⭐️ 8.0/10
+### [COSIMA Cookbook for Ocean and Sea-Ice Modelling](https://arxiv.org/abs/2611.30182) ⭐️ 8.0/10
 
-Researchers introduce GC-3DEddy, a large autoregressive framework that utilizes routine satellite observations and location data to reconstruct and forecast the three-dimensional subsurface structures of oceanic mesoscale eddies at a 1/12-degree horizontal resolution. The model reconstructs temperature and salinity fields and predicts their evolution for up to ten days without requiring historical subsurface or reanalysis inputs during inference. Evaluations show that GC-3DEddy reduces reconstruction root mean square error \(RMSE\) by up to 43.71% and improves ten-day temperature forecasting RMSE by up to 34.6% compared to baseline methods.
+The source reports on the COSIMA Cookbook, an open-source educational and research resource utilizing Jupyter notebooks and Python tools like Xarray and Dask to analyze large ocean and sea-ice model outputs. Developed by the Consortium for Ocean-Sea Ice Modelling in Australia \(COSIMA\), it covers global and regional configurations such as ACCESS-OM2, ACCESS-OM3, and MOM6. The resource has contributed to the international adoption of these models and facilitated over 100 peer-reviewed papers and 20 PhD projects.
 
-rss · arXiv physics.ao-ph · Dec 15, 05:00
+rss · arXiv physics.ao-ph · Dec 16, 05:00
 
-**「Context」** While satellites provide near-global surface observations, transforming these measurements into predictive views of the subsurface remains a central challenge in oceanography because mesoscale eddies drive vital heat, carbon, and nutrient budgets while remaining hidden beneath the surface. The authors note that the predicted fields maintain coherent, tilted eddy structures that illustrate evolution stages from formation to dissipation. However, the source does not detail potential limitations regarding computational costs or performance anomalies across different oceanic basins.
+**「Context」** The project addresses the steep entry cost of analyzing complex gridded model data by packaging expert workflows into reusable recipes organized around a gastronomy theme. It relies on community contributions via GitHub and regular hackathons to maintain its documentation website. The source notes that these workflows extend to any model output loadable by Python&\#x27;s Xarray package.
 
-**「Relevance」** Geoscience and geography faculty can incorporate this framework into advanced remote sensing and physical oceanography courses to demonstrate machine learning applications in Earth sciences. Researchers studying ocean variability, marine ecosystems, and climate processes can apply these methods to bridge surface satellite data with subsurface ocean dynamics.
+**「Relevance」** This resource can be directly integrated into computational oceanography and climate science courses to teach scalable geospatial data analysis workflows. Researchers can also adopt its pre-packaged diagnostic recipes to streamline the analysis of large ocean-sea-ice model outputs.
 
-**Tags**: `#remote sensing`, `#oceanography`, `#climate science`, `#geospatial modeling`, `#water resources`
+**Tags**: `#oceanography`, `#sea ice`, `#climate modeling`, `#Python`, `#geospatial education`
 
 ---
 
 <a id="item-geo-science-edu-6"></a>
-### [New Model Shows Agrivoltaic Systems Cool Crops and Farm Workers](https://eos.org/research-spotlights/solar-panels-can-cool-crops-and-workers-chinese) ⭐️ 8.0/10
+### [El Niño Drives Sharp Increases in Dengue Cases Across the Americas](https://eos.org/research-and-developments/in-some-regions-el-nino-is-dramatically-driving-up-dengue-cases) ⭐️ 8.0/10
 
-Hosseini and colleagues have developed a new microclimate model to simulate agrivoltaic systems, which integrate solar panels with agricultural land. Testing the model on a hypothetical tomato farm using Princeton, New Jersey weather data, the researchers found that panels lowered daytime leaf temperatures by an average of 1.84°C and reduced water loss by 22.4%. Furthermore, panels over crops ran 5.6°C cooler than those over bare soil—recovering 15% of heat-induced photovoltaic efficiency losses—and reduced human thermal stress for workers by 4.46°C.
+Record-breaking El Niño conditions and shifting precipitation patterns are dramatically increasing dengue fever cases across parts of South America and the United States. A recent study notes that global cases surged 34-fold between 1990 and 2024, reaching about 14.7 million annually. In 2026, nations like Peru and Ecuador declared states of emergency after reporting tens of thousands of cases and hundreds of deaths, while Florida experienced its worst dengue outbreak in decades.
 
-rss · Eos \(AGU\) · Dec 15, 14:06
+rss · Eos \(AGU\) · Dec 16, 17:02
 
-**「Context」** Published in the Journal of Advances in Modeling Earth Systems \(JAMES\), the study addresses the limitation that previous research often evaluated light conditions or crop growth separately rather than the complex interactions among microclimates, crop types, and panel configurations. The model was validated using field data from Davis, California, and Chicago, Minnesota. The source notes that while simulated crops received 47% less sunlight, their carbon uptake dropped by only 31% due to reduced heat stress.
+**「Context」** Dengue is a mosquito-borne viral illness causing symptoms such as aches, nausea, and severe rashes. Public health officials emphasize that while extreme weather like floods and droughts favor mosquito reproduction by creating breeding grounds or forcing water storage, non-weather factors like unplanned urbanization and human mobility also drive transmission. The World Meteorological Organization indicates that the current El Niño has an 80% likelihood of lasting through May, complicating future predictions.
 
-**「Relevance」** This research provides quantitative data and modeling approaches that can be directly incorporated into undergraduate or graduate courses covering renewable energy integration, regional microclimates, and sustainable land-use planning. Researchers studying the water-energy-food nexus can also utilize these simulation parameters to assess agricultural productivity and worker safety under varying climate scenarios.
+**「Relevance」** This item provides an interdisciplinary case study for teaching regional geography, climate science, and public health by connecting atmospheric anomalies to vector-borne disease patterns.
 
-**Tags**: `#agrivoltaics`, `#microclimate`, `#renewable energy`, `#water resources`, `#climate modeling`
+**Tags**: `#El Niño`, `#climate change`, `#disease vectors`, `#water resources`, `#regional geography`
 
 ---
 
 <a id="item-geo-science-edu-7"></a>
-### [Grand Canyon Rocks Reveal Ancient 19-Hour Days](https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day) ⭐️ 8.0/10
+### [Pairing Geoscientists with Community Partners in Newark](https://eos.org/science-updates/this-education-ecosystem-pairs-geoscientists-with-community-partners) ⭐️ 8.0/10
 
-Researchers studying 1.25-billion-year-old mudstone and carbonate layers in the Grand Canyon&\#x27;s Hakatai Shale have used Milankovitch cycles to reconstruct ancient planetary dynamics. The team reported in Nature Geoscience that depositional patterns reflecting Earth&\#x27;s orbital parameters indicate a day lasted only 19 hours during the Proterozoic and that the Moon was approximately 10% closer than it is today.
+The Newark Geoscience Ecosystem \(NewGeo\) program at Rutgers University–Newark pairs earth science graduate students with local community organizations and K-12 educators to conduct place-based environmental research. Involving two cohorts of five or six graduate students from the Earth and Environmental Sciences Department, the program addresses community-defined priorities such as urban agriculture soil management and water quality monitoring near industrial and transportation hubs.
 
-rss · Eos \(AGU\) · Dec 15, 14:05
+rss · Eos \(AGU\) · Dec 16, 14:07
 
-**「Context」** This research connects astronomical variations to sedimentary analysis, building on the known principle that Earth&\#x27;s orbit and axial tilt vary on multi-thousand-year timescales due to gravitational interactions. Because modeling ancient Earth-Moon distances from first principles is difficult and relies on increasingly uncertain data further back in time, these geological observations serve as a crucial empirical check on theoretical models.
+**「Context」** The initiative addresses the historical disconnect between academic research institutions and local communities by treating public engagement as a core scholarly skill rather than an extracurricular distraction. Program evaluations indicate that students improved their communication, collaboration, and teaching skills, while community partners reported positive, transparent collaborations. However, the source notes that the long-term sustainability of such programs is uncertain amid declining public funding and requires institutionalization and diversified funding sources.
 
-**「Relevance」** Faculty can use this study in introductory earth science or regional geology lectures to illustrate deep time, stratigraphy, and astronomical forcing. The work also highlights the need for future research to analyze similar-aged rock records on other continents to rule out local climatic influences.
+**「Relevance」** Faculty can use the NewGeo model as a concrete template for designing community-engaged coursework, interdisciplinary graduate training programs, or K-12 STEM outreach activities centered on urban hydrology, soil science, and environmental justice.
 
-**Tags**: `#geology`, `#stratigraphy`, `#milankovitch cycles`, `#earth-moon system`, `#grand canyon`
+**Tags**: `#geoscience education`, `#community engagement`, `#environmental justice`, `#hydrology and soils`, `#STEM workforce development`
 
 ---
 
 <a id="item-geo-science-edu-8"></a>
-### [Delayed Secondary Landslide Follows Bhutan GLOF](https://eos.org/thelandslideblog/sintaphu-glof-landslide-1) ⭐️ 8.0/10
+### [Tracking the Progressive Landslide Evolution After Bhutan&\#x27;s Sintaphu Lake GLOF](https://eos.org/thelandslideblog/sintaphu-lake-glof-2) ⭐️ 8.0/10
 
-Planet Labs satellite imagery reveals a massive delayed secondary landslide in the Takshimakha region following the 30 October 2026 glacial lake outburst flood \(GLOF\) at Sintaphu Lake in Bhutan. The source reports that the valley wall collapse occurred almost a week after the flood, measuring approximately 900 meters wide at the valley floor and 480 meters from crown to toe, successfully blocking the valley.
+Dave Petley uses sequential Planet Labs satellite imagery draped on a Google Earth DEM to document the progressive enlargement of a secondary landslide following the 30 October 2026 GLOF at Sintaphu Lake, Bhutan. Between November 5 and November 13, 2026, the landslide experienced significant retrogressive failures, including a northeast expansion with a retrogression length of about 200 meters and a southwest slip extending the crown toward the ridgeline.
 
-rss · Eos \(AGU\) · Dec 15, 08:15
+rss · Eos \(AGU\) · Dec 16, 10:04
 
-**「Context」** The source notes that while the initial GLOF likely undermined the slope&\#x27;s toe, the slope did not fail immediately, and high-resolution satellite imagery from 3 and 4 November 2026 could not detect pre-failure movement. Without daily satellite capabilities, such delayed failures would typically be misattributed to the initial flood event.
+**「Context」** The source reports that this sequential imagery captures poorly documented progressive landslide evolution following a glacial lake outburst flood. While winter months in the area receive little rainfall and snowmelt likelihood remains uncertain, future slope stability during the 2027 summer monsoon poses potential valley blockage risks despite few local assets.
 
-**「Relevance」** This case provides a compelling real-world example for teaching remote sensing, GIS, and geomorphology, demonstrating the value of high-temporal-resolution satellite imagery in identifying complex cascade hazards.
+**「Relevance」** This case study provides exceptional visual and conceptual material for geomorphology, natural hazards, and remote sensing courses analyzing post-GLOF slope dynamics and retrogressive slope failure.
 
-**Tags**: `#GLOF`, `#landslides`, `#remote sensing`, `#geomorphology`, `#Bhutan`
+**Tags**: `#landslides`, `#GLOF`, `#remote sensing`, `#geomorphology`, `#Bhutan`
 
 ---
 
 <a id="item-geo-science-edu-9"></a>
-### [Karnataka Reports 36,000 Dried Lakes Amid Deepening Drought](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRndLLTNZdWl3REwyS2JCbXJOU2NFdXdRdVAtYnVHWXc3UzBTczBERHVIVmJ2Y1pONWxHb1JjTjZxZ2g3alNmX29JeTBnYmV2SVdLb3J5VmxHdUg4VjMtTnZXWlY4Q3B4Q2hzMnFQR0FzMjNFZktRZURQTWtJbVhnTFBiMjVXMVZyb3B1VzlMMmRhWERTa2pEbnp5MHN2SWY1N040bWEyc05aNVlCeWNCSU94RQ?oc=5) ⭐️ 7.0/10
+### [Atmospheric Explosions Reveal Gradual Venusian Volcanic Resurfacing](https://eos.org/research-spotlights/atmospheric-explosions-reveal-venusian-volcanic-history) ⭐️ 7.0/10
 
-Nature World News reports that Karnataka has stated 36,000 lakes have dried up as severe drought conditions deepen across the region. This striking metric highlights a massive loss of surface water storage within the state.
+A recent study in AGU Advances by Austin et al. surveyed roughly 600 atmospheric explosion scars on Venus to investigate planetary resurfacing. The researchers found that these airburst scars exhibit a nonrandom distribution across the surface, strongly supporting the hypothesis of gradual, volcano-driven surface renewal rather than a single catastrophic event.
 
-rss · Google News: climate and water · Dec 15, 13:27
+rss · Eos \(AGU\) · Dec 16, 14:07
 
-**「Context」** The report reflects ongoing climate-induced water stress and regional precipitation deficits affecting water resource availability in southern India. The source provides limited methodological details regarding the assessment timeline or exact criteria used to define dried lakes.
+**「Context」** Because Venus lacks surface water, scientists generally agree that volcanoes drive its surface renewal, though debate has persisted over whether the process happened rapidly or gradually. The authors used meteorite airburst scars—which differ from traditional impact craters and are more sensitive to gradual resurfacing—to help settle this question, aligning with the &quot;plutonic-squishy lid&quot; theory of rocky world evolution.
 
-**「Relevance」** This case study offers an impactful real-world example for teaching regional geography, hydrology, and the cascading impacts of climate change on surface water. Researchers can cite these figures when framing studies on South Asian monsoon variability and localized drought vulnerability.
+**「Relevance」** Faculty can use these findings in planetary geology or earth science courses to discuss comparative planetology, volcanism, and how impact and airburst features inform planetary history.
 
-**Tags**: `#drought`, `#water resources`, `#regional geography`, `#climate impacts`, `#india`
+**Tags**: `#planetary geology`, `#volcanism`, `#Venus`, `#geomorphology`, `#earth science`
 
 ---
 
 <a id="item-geo-science-edu-10"></a>
-### [Panama Canal Sells Out Long-Term Slots Through Early April Due to Drought](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmhvWFdNdnJZanBnUlJOblc2U0R4TXdMQlZpUWtrTUdBSEIteFlZVzFUOEZQbGRaSnhpYlVrc29rYlp1dVN5THpVcE81NDlpemZwZl9kMXl5NTBzYWM4dEVqNFZ3UVNubDZRd2tZekdwRUl4aGM0NmhMZGxTMW1UZkRzNTFYaFpCVWIyQlBXTjBOUDdDXzJSdEFpc25MOFREZmstSjJtVUtWQnd6djliT1J2NA?oc=5) ⭐️ 7.0/10
+### [Fiji Faces El Niño Water Crisis Amid Commercial Exports](https://news.google.com/rss/articles/CBMifEFVX3lxTE1IRGZ0RlhjQjlSQTVnVnRtOHhRV0lxYkVTVEdnN1p4c2xfc24zbjFPNmd3TGFGa2paRmQ4dW1BUGFrY25YUmtldnFzeTRPemZqdzFONWROYlJfaU5WNmwzRDAtcEYtMExhcXFPZ21LZWh4RUtZZVlQRGdIS0k?oc=5) ⭐️ 7.0/10
 
-The Panama Canal has sold out its long-term transit slots through early April as mounting drought risks threaten regional water levels. This operational constraint highlights ongoing environmental pressures affecting maritime logistics and scheduling through the vital global trade route.
+CNN reports that Fiji is currently experiencing a severe water crisis driven by El Niño conditions while continuing to export bottled water overseas. The article highlights the contrast between domestic water shortages and the commercial extraction and shipping of local water resources.
+
+rss · Google News: climate and water · Dec 16, 10:09
+
+**「Context」** This reporting builds on ongoing concerns regarding how climate phenomena like El Niño exacerbate water scarcity in small island developing states. The source outlines the tension between local resource scarcity and export-driven economic activities without detailing specific volume statistics.
+
+**「Relevance」** This case study can be used in regional geography, climatology, or water resource management courses to discuss climate impacts, resource allocation, and environmental justice. It provides a contemporary example for investigating the trade-offs between export economies and domestic basic needs during climate-induced droughts.
+
+**Tags**: `#El Niño`, `#water resources`, `#regional geography`, `#climate impacts`, `#Fiji`
+
+---
+
+<a id="item-geo-science-edu-11"></a>
+### [Prolonged Drought Triggers Water and Food Shortages in Tonga](https://news.google.com/rss/articles/CBMijwFBVV95cUxNY09rU2lVR0xwUVEzNjVZYS03ZXNodTdxaHo4MHFPZ2tvSmpZVDE5RkwyWjlpYUZpS2pIaE9LWUZlQ0E4MXZ3YkpXOEpDSFhRemRsemxEay1Id2NLT1dnaTRlWDNJUktpRTVrNnptNDV6czg4V0pZTkN5LTNhVm1sWk92anZ2T3BUNVBYdzNobw?oc=5) ⭐️ 7.0/10
+
+A prolonged drought in Tonga has depleted rainwater tanks and generated official warnings regarding potential food shortages. The source highlights the severe impact of dry conditions on essential water supplies and agricultural stability in the region.
+
+rss · Google News: climate and water · Dec 16, 14:42
+
+**「Context」** This situation underscores the vulnerability of island nations heavily reliant on rainwater harvesting systems for freshwater. The source notes that the ongoing dry spell directly threatens local food security, though detailed quantitative metrics regarding precipitation deficits or crop loss are not provided.
+
+**「Relevance」** Instructors can use this event as a real-world case study in regional geography, hydroclimatology, and courses focusing on island vulnerability and water resource management. It offers a tangible example of climate-driven pressures on island populations.
+
+**Tags**: `#drought`, `#water resources`, `#climate impacts`, `#regional geography`, `#Oceania`
+
+---
+
+<a id="item-geo-science-edu-12"></a>
+### [Panama Canal Sells Out Long-Term Slots Through Early April Amid Drought](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmhvWFdNdnJZanBnUlJOblc2U0R4TXdMQlZpUWtrTUdBSEIteFlZVzFUOEZQbGRaSnhpYlVrc29rYlp1dVN5THpVcE81NDlpemZwZl9kMXl5NTBzYWM4dEVqNFZ3UVNubDZRd2tZekdwRUl4aGM0NmhMZGxTMW1UZkRzNTFYaFpCVWIyQlBXTjBOUDdDXzJSdEFpc25MOFREZmstSjJtVUtWQnd6djliT1J2NA?oc=5) ⭐️ 7.0/10
+
+The source reports that the Panama Canal has completely sold out its long-term transit slots through early April. This booking limitation arises as persistent drought risks continue to threaten water levels along the vital maritime route.
 
 rss · Google News: climate and water · Dec 15, 21:01
 
-**「Context」** This development builds on recurring climate-induced water shortages that have repeatedly forced transit restrictions and draft limits across the canal infrastructure. The source notes these challenges stem directly from adverse hydrological conditions impacting operational capacity.
+**「Context」** The operational restrictions build on ongoing challenges regarding water management and climate variability affecting global shipping canals. The source notes these constraints directly stem from mounting drought risks impacting available water resources.
 
-**「Relevance」** Instructors can use this event as a real-world case study in economic geography and hydrology courses to illustrate how climate variability impacts global supply chains. Researchers investigating water resource management under drought scenarios may also incorporate these ongoing transit limitations into vulnerability assessments.
+**「Relevance」** Instructors can use this event in regional geography or earth science courses as a real-world case study on climate impacts, water resource management, and global supply chain vulnerabilities.
 
 **Tags**: `#Panama Canal`, `#drought`, `#water resources`, `#climate impacts`, `#regional geography`
 
 ---
 
-<a id="item-geo-science-edu-11"></a>
-### [China&\#x27;s Entry into CORSIA and Global Aviation Emissions](https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions) ⭐️ 7.0/10
-
-The Civil Aviation Administration of China announced that the country will participate in the UN&\#x27;s Carbon Offsetting and Reduction Scheme for International Aviation \(CORSIA\) for the 2027-2029 period. This move covers a portion of the scheme&\#x27;s second phase and aligns with commitments made at COP31 by Chinese leadership. Studies estimate that Chinese airlines&\#x27; offsetting obligations in 2027 will reach between 10 million and 11.6 million tonnes of CO2.
-
-rss · Carbon Brief · Dec 15, 17:10
-
-**「Context」** CORSIA is an International Civil Aviation Organization \(ICAO\) program designed to make international flight growth carbon-neutral post-2020 by requiring airlines to cancel carbon credits or use sustainable aviation fuels \(SAF\). While joining, China has expressed long-standing concerns regarding fairness, responsibility allocation, and credit rules. Uncertainties remain regarding whether Chinese domestic carbon credits will achieve ICAO eligibility and whether planned SAF production capacity will translate into adequate actual supply.
-
-**「Relevance」** This article provides valuable case-study material for introductory earth science and regional geography courses examining international climate policy, carbon markets, and transport decarbonisation. Researchers can also use these developments to study cross-border carbon trading and the integration of emerging economies into global regulatory frameworks.
-
-**Tags**: `#climate policy`, `#aviation emissions`, `#China`, `#carbon markets`, `#sustainable aviation fuels`
-
----
-
-<a id="item-geo-science-edu-12"></a>
-### [Western Voters Favor Compromise on Colorado River Drought](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHhKYXh2clQ4S0FTMTA3cnBwbUoxMDVWRkkzOE5pbFAySDBNYzIyTTN6aVFGbzNJT2h6MC1kWG41OWhXWWVVYzZhcFRyV2RUVmZvanAwVloxcWJ1dUxLMDIxUGF6VzZuQlYwRUZnRXhXcDgwM3phbHA2aDlTQXlac291NVJJUldhRDJ2bUJzLTBIdUNyTUV4MDRDMjM?oc=5) ⭐️ 6.0/10
-
-A recent public opinion poll reports that Western voters strongly favor compromise and proactive measures to address ongoing drought and water supply concerns within the Colorado River basin. The source highlights regional anxieties over water availability, though it lacks specific numerical datasets, sampling methodologies, or detailed polling timeframes.
-
-rss · Google News: climate and water · Dec 15, 21:42
-
-**「Context」** This public sentiment builds on decades of escalating allocation challenges and structural water scarcity across the arid Western United States. The source notes the broad demand for cooperative resource management, but omits specific limitations regarding survey margins of error or respondent demographics.
-
-**「Relevance」** Instructors in geography and environmental policy can use this finding to spark discussions on public perceptions of water governance and stakeholder negotiation in the American West.
-
-**Tags**: `#Colorado River`, `#water resources`, `#drought`, `#regional geography`, `#public opinion`
-
----
-
 <a id="item-geo-science-edu-13"></a>
-### [Surprise Considers Drought Plan to Halt New Development](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZmZ0a19ISnc2TDNNZU5XYzBmaE84M0NZa0g1M1hVWnBJblBhNk9KUlNEUlY5eHFqclFLQlZXWGRZUW8zS1AwM2dWa1JuRFJYbXk1RmZsNlRnOEdHT19HT19CenlMbC1lajl6ZkloaVBBWmw1UlhQS2pEX2gwMklDSm14ODRtVWF0RllnLVF4NWhFTG9nVW5ZcGUtS0Fva1pFbDVQTXFnb3pvaGUtRkFxQlJURFVJUHpfZnh5TDBRM1RfaHFtMXBGYmtMMHBYQXNiTEpYRjhUazB0YTJrYUdNQWtB?oc=5) ⭐️ 6.0/10
+### [Surprise, Arizona Considers Drought Plan to Halt New Development](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZmZ0a19ISnc2TDNNZU5XYzBmaE84M0NZa0g1M1hVWnBJblBhNk9KUlNEUlY5eHFqclFLQlZXWGRZUW8zS1AwM2dWa1JuRFJYbXk1RmZsNlRnOEdHT19HT19CenlMbC1lajl6ZkloaVBBWmw1UlhQS2pEX2gwMklDSm14ODRtVWF0RllnLVF4NWhFTG9nVW5ZcGUtS0Fva1pFbDVQTXFnb3pvaGUtRkFxQlJURFVJUHpfZnh5TDBRM1RfaHFtMXBGYmtMMHBYQXNiTEpYRjhUazB0YTJrYUdNQWtB?oc=5) ⭐️ 6.0/10
 
-The city of Surprise, Arizona, is considering a new drought management plan that would temporarily halt new real estate development during severe water shortages. According to ABC15 Arizona, the proposed policy aims to protect existing water supplies as the region faces ongoing aridification and increasing pressure on municipal resources.
+The city of Surprise, Arizona, is considering a new drought management plan that would halt new urban development during periods of severe water shortages. ABC15 Arizona reports that this proposal aims to address escalating regional water constraints by tying future municipal growth directly to available water supplies.
 
-rss · Google News: climate and water · Dec 16, 01:45
+rss · Google News: climate and water · Dec 16, 18:28
 
-**「Context」** This municipal proposal builds on broader efforts across the American Southwest to adapt urban planning and growth management to tightening water constraints, particularly along the Colorado River basin. The source report is brief and does not detail specific trigger thresholds or implementation timelines for the restrictions.
+**「Context」** This policy proposal reflects broader municipal challenges across arid regions of the American Southwest as cities grapple with diminishing long-term water availability and increasing pressure on existing resources. The source highlights policy measures that local governments are evaluating to manage extreme shortages, though specific implementation timelines or detailed restriction thresholds are not provided.
 
-**「Relevance」** This policy proposal provides a timely, real-world case study for undergraduate courses in regional geography, urban planning, or earth science to examine the intersection of climate adaptation, municipal water security, and sustainable growth.
+**「Relevance」** This case study can be used in urban geography and resource management courses to illustrate the intersection of municipal growth management, climate adaptation, and water security in desert cities.
 
-**Tags**: `#water resources`, `#drought management`, `#regional geography`, `#urban development`, `#arizona`
+**Tags**: `#water resources`, `#drought management`, `#regional geography`, `#urban development`
+
+---
+
+<a id="item-geo-science-edu-14"></a>
+### [Melaka Designated as Malaysia&\#x27;s 12th National Geopark](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bzdEZE9FVmVhWTdMYWtDV0ZJb2RITXJXWHVSZGV0T3o1WkVwYW1feG1reG92NnZDOU9IVUV0OWNhOG1xODZ0aWMydEg4VU1ITjRKcS1pOWUwSEhkRkp0eHBnYzc?oc=5) ⭐️ 5.0/10
+
+The Ministry of Natural Resources and Environmental Sustainability has officially recognized Melaka as Malaysia&\#x27;s 12th National Geopark. The source announces this designation without detailing specific geological features, boundaries, or supporting survey data.
+
+rss · Google News: GIS and geoscience education · Dec 16, 15:45
+
+**「Context」** This designation expands Malaysia&\#x27;s network of protected geological sites under national oversight. The provided text lacks details regarding the underlying geological formations, management plans, or potential conservation uncertainties.
+
+**「Relevance」** This development can be integrated into regional geography or Southeast Asian geoscience courses as a case study on national conservation policy and geopark designations. Researchers studying Malaysian stratigraphy or regional resource management may monitor subsequent Ministry releases for site-specific data.
+
+**Tags**: `#geopark`, `#regional geography`, `#Malaysia`, `#geoscience`
 
 ---
